@@ -1,0 +1,2 @@
+module SmartWallet {
+}
